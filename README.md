@@ -5,7 +5,7 @@ Construyo aplicaciones web y sistemas de gestión a medida enfocados en resolver
 - 🛠️ **Stack principal:** Next.js, React, TypeScript, Node.js, NestJS, Python (Flask / Django)
 - 🗄️ **Bases de datos & Cloud:** PostgreSQL, MySQL, MongoDB (Mongoose / Atlas), SQLite, Vercel, Cloudinary
 - 🏗️ **Enfoque actual:** Arquitectura de sistemas escalables, APIs, automatización de procesos y profundizando en Go y microservicios
-- 🌐 **Portfolio:** [portafolio-one-hazel.vercel.app](https://portafolio-one-hazel.vercel.app)
+- 🌐 **Portfolio:** [patocorbalanportfolio.vercel.app](https://patocorbalanportfolio.vercel.app)
 
 ---
 
